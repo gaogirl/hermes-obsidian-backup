@@ -23,6 +23,7 @@
 
 ## Tag Taxonomy
 - `ai`、`llm`、`machine-learning`
+- `company`
 - `model`、`architecture`、`training`、`inference`
 - `tool`、`programming`、`automation`
 - `work`、`method`、`learning`

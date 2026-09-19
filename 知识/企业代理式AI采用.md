@@ -1,10 +1,10 @@
 ---
 title: 企业代理式AI采用
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2026-09-03
 type: concept
 tags: [ai, llm, automation, work, research]
-sources: [raw/articles/openai-enterprise-ai-adoption-2026-08-12.md]
+sources: [raw/articles/openai-enterprise-ai-adoption-2026-08-12.md, raw/articles/openai-atv-big-air-tour-chatgpt-work-2026-09-02.md]
 confidence: medium
 ---
 
@@ -17,6 +17,12 @@ confidence: medium
 - OpenAI 报告称，其企业客户中按月度每活跃用户输出 token 排名前 10% 的“前沿企业”，2026 年 6 月的该指标为典型企业的 8.3 倍，高于 1 月的 2.6 倍；该指标仅是使用深度的代理变量。^[raw/articles/openai-enterprise-ai-adoption-2026-08-12.md]
 - 同一客户样本中，截至 6 月 Codex 占 Codex 与 ChatGPT 合并输出 token 的 64%。这可作为代码和委派式工作在该样本中增长的信号，而非跨厂商的市场份额或因果证明。^[raw/articles/openai-enterprise-ai-adoption-2026-08-12.md]
 - 实施重点是把代理接入业务上下文和工具，同时配置权限、治理及人工复核，并将有效的个人用法沉淀为共享工作流。^[raw/articles/openai-enterprise-ai-adoption-2026-08-12.md]
+
+## 2026-09-03 的补充案例
+
+OpenAI 发布的 ATV Big Air Tour 客户案例显示，一个两人团队把定时信息核查、跨网站纠错邮件草拟、商品照片盘点、补货建议和网站 AEO 审计组合成 ChatGPT Work 工作流。OpenAI 报告活动信息复核时间由每周约 8 小时降至 1 小时，库存到补货由 2–3 天降至 2–3 小时；这些数字来自供应商客户案例，未提供受控对照或第三方审计。^[raw/articles/openai-atv-big-air-tour-chatgpt-work-2026-09-02.md]
+
+该案例补充了“采用”的另一种形态：小企业不一定先部署复杂的自主代理，而是把高频、可检查、跨工具的后台任务逐步编排为自动化流程，并保留人工确认环节。AEO 流量变化和 FAQ 可检索性判断仍需独立数据验证。^[raw/articles/openai-atv-big-air-tour-chatgpt-work-2026-09-02.md]
 
 ## 对本知识库的意义
 
