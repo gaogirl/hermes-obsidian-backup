@@ -1,10 +1,10 @@
 ---
 title: AI辅助形式化数学
 created: 2026-09-06
-updated: 2026-09-09
+updated: 2026-10-07
 type: concept
 tags: [ai, llm, machine-learning, programming, research, learning]
-sources: [raw/articles/anthropic-formalizing-fermat-last-theorem-2026-09-05.md, raw/articles/openai-navier-stokes-2026-09-08.md]
+sources: [raw/articles/anthropic-formalizing-fermat-last-theorem-2026-09-05.md, raw/articles/openai-navier-stokes-2026-09-08.md, raw/articles/openai-sharing-ai-progress-mathematics-2026-10-06.md]
 confidence: medium
 ---
 
@@ -27,6 +27,8 @@ OpenAI 于 2026-09-08 声明，其内部多代理系统产出了解析证明及 
 但该主张目前仅来自 OpenAI 发布，且涉及 Millennium Prize 问题，不能在独立专家审稿、Lean 构建复现、对形式化与非形式化证明对应关系核验完成前当作已获数学共同体确认的定论。应将它与 Anthropic 的费马大定理形式化案例区分：后者侧重对已知定理的端到端形式化，前者声称是新的问题解答。^[raw/articles/openai-navier-stokes-2026-09-08.md]
 
 ## 方法启示
+
+OpenAI 于 2026-10-06 发布一批数学结果，并公开 Lean 形式化、10 份推理摘要、计算量估计和尝试统计，说明前沿数学披露可以同时提供结果、形式检查材料和过程证据。但这些材料仍不能替代独立数学审查；应区分形式代码可构建、数学陈述正确和研究结论获得共同体认可三个层次。^[raw/articles/openai-sharing-ai-progress-mathematics-2026-10-06.md]
 
 1. **把证明拆成可检查的子目标。** 多代理分别处理概念、引理和更高层定理，再由共享平台协调状态。
 2. **让工具承担机械验证。** Lean 检查逻辑链，减少仅凭语言流畅度接受错误证明的风险。

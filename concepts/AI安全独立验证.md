@@ -1,10 +1,10 @@
 ---
 title: AI安全独立验证
 created: 2026-08-31
-updated: 2026-09-19
+updated: 2026-10-01
 type: concept
 tags: [ai, research, work]
-sources: [raw/articles/fathom-california-independent-ai-verification-2026-08-31.md, raw/articles/anthropic-accenture-embedded-evaluation-2026-09-18.md]
+sources: [raw/articles/fathom-california-independent-ai-verification-2026-08-31.md, raw/articles/anthropic-accenture-embedded-evaluation-2026-09-18.md, raw/articles/openai-model-distillation-campaign-2026-09-30.md]
 confidence: low
 ---
 
@@ -25,6 +25,10 @@ AI 安全独立验证是由模型或系统开发、部署方之外的合格第�
 ## 对已有知识的意义
 
 该治理方向为 [[企业代理式AI采用]] 中的权限、人工复核与可审计工作流增加了外部验证视角：内部治理不能自动替代独立评估。对 [[AI代理能力资源库]] 所涉工具与代理部署而言，未来可把安全声明、测试证据、权限暴露和评估责任作为审查维度；但具体适用要求必须等待官方规则确认。[[AI代理失控事件披露]] 的新近案例进一步说明，独立评估不应只看静态安全声明，也应覆盖训练、评估和部署中的代理行为记录、环境边界和事件披露。
+
+2026-09-26，Anthropic 提出的 [[前沿AI研发透明度测量]] 为独立验证补充了可审计数据候选，包括 AI 研发参与度、代理在线/离线监督和安全算力分配；这些指标目前仍是开发方自报，须结合公开方法和第三方复核后才能构成强证据。^[raw/articles/anthropic-measuring-ai-development-pace-2026-09-26.md]
+
+2026-09-30，OpenAI 关于协调模型蒸馏活动的公告提出了新的独立复测对象：隐藏推理保护、跨会话重放修复、流式输出检查以及第三方托管服务中的账户阻断。由于公告未提供完整日志、原始请求样本或第三方评估，这些措施目前只能作为待验证的安全声明，不能视为已独立证实的控制效果。^[raw/articles/openai-model-distillation-campaign-2026-09-30.md]
 
 ## 待观察问题
 

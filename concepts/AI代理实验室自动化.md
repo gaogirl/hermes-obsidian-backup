@@ -1,10 +1,10 @@
 ---
 title: AI代理实验室自动化
 created: 2026-09-09
-updated: 2026-09-09
+updated: 2026-09-28
 type: concept
 tags: [ai, llm, machine-learning, automation, research, programming]
-sources: [raw/articles/openai-gpt-5-6-sol-quantum-experiments-2026-09-08.md]
+sources: [raw/articles/openai-gpt-5-6-sol-quantum-experiments-2026-09-08.md, raw/articles/reuters-roche-autonomous-ai-labs-2026-09-28.md]
 confidence: medium
 ---
 
@@ -19,6 +19,12 @@ AI 代理实验室自动化，是把模型接入实验控制、分析和模拟�
 OpenAI 报道，MIT EQuS 将 GPT-5.6 Sol 经由 Codex 和测量专用 skills 接入一块未校准的六量子比特芯片。系统根据设计目标选择参数、运行测量、分析结果，并决定精调还是交接下一项测量；在信号清晰时，据称可完成跃迁频率识别、控制与读出脉冲校准以及量子信息保持时间测定。^[raw/articles/openai-gpt-5-6-sol-quantum-experiments-2026-09-08.md]
 
 该案例的关键限制同样明确：在弱信号或高噪声结果下，系统会更慢地找到合适参数，并有时需要经验研究者指导。因而该来源支持的是“已定义的常规工作流可被部分自主执行”，不支持把它泛化为代理已能独立解释所有模糊物理现象。^[raw/articles/openai-gpt-5-6-sol-quantum-experiments-2026-09-08.md]
+
+## Roche 药物研发案例
+
+Reuters 报道，Roche 表示已开始建设 autonomous AI-driven labs，以加速药物研发发现；公司称 2026 年前两个季度末回溯的研发管线决策中，40% 有可追踪的 AI 或计算贡献，Target Nexus 计划在 2026 年底参与 80% 的研究组合决策。比例和研发成功率来自公司投资者日披露，不能直接等同于 AI 的因果增益。^[raw/articles/reuters-roche-autonomous-ai-labs-2026-09-28.md]
+
+该案例把闭环从单次实验参数优化扩展到实验执行、数据分析、研究组合决策与资源配置，但自主程度、人工审批、审计记录和跨机构复现仍待技术材料核验。
 
 ## 设计与治理要点
 

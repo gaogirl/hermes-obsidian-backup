@@ -1,10 +1,10 @@
 ---
 title: 企业代理式AI采用
 created: 2026-08-12
-updated: 2026-09-03
+updated: 2026-09-30
 type: concept
 tags: [ai, llm, automation, work, research]
-sources: [raw/articles/openai-enterprise-ai-adoption-2026-08-12.md, raw/articles/openai-atv-big-air-tour-chatgpt-work-2026-09-02.md]
+sources: [raw/articles/openai-enterprise-ai-adoption-2026-08-12.md, raw/articles/openai-atv-big-air-tour-chatgpt-work-2026-09-02.md, raw/articles/openai-small-business-sbdc-2026-09-29.md]
 confidence: medium
 ---
 
@@ -27,6 +27,10 @@ OpenAI 发布的 ATV Big Air Tour 客户案例显示，一个两人团队把定�
 ## 对本知识库的意义
 
 这为 [[AI代理能力资源库]] 的“工具互操作与工作流能力”提供了企业落地视角：能力建设不只取决于模型或工具连接，还取决于最小权限、复核和可复用流程。作为本地代理框架，[[Hermes Agent]] 的定时任务、工具调用和技能扩展同样应遵守这些治理边界。
+
+## 2026-09-29 的小企业采用信号
+
+OpenAI 与 America’s SBDC 的合作把代理式 AI 采用拆成顾问培训、线下实践工作坊、行业指南和后续跟踪四个环节，计划培训约 150 名顾问并触达至少 1,000 家小企业。OpenAI 配套报告称，近期一周约 400 万名小企业员工使用其工具，且 2026 年 8 月 agentic output tokens 占小企业产品输出 token 的约三分之二；这些数字来自供应商报告，不能单独证明全行业采用率或生产率提升。^[raw/articles/openai-small-business-sbdc-2026-09-29.md]
 
 ## 待验证问题
 

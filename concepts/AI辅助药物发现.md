@@ -1,10 +1,10 @@
 ---
 title: AI辅助药物发现
 created: 2026-09-05
-updated: 2026-09-05
+updated: 2026-09-28
 type: concept
 tags: [ai, machine-learning, research, health]
-sources: [raw/articles/google-gelomics-ai-drug-discovery-2026-09-04.md]
+sources: [raw/articles/google-gelomics-ai-drug-discovery-2026-09-04.md, raw/articles/reuters-roche-autonomous-ai-labs-2026-09-28.md]
 confidence: low
 ---
 
@@ -18,7 +18,12 @@ AI 辅助药物发现是把机器学习、细胞/组织实验和分子空间数�
 
 Google Australia 报道，Gelomics 将三维人体组织模型、逐细胞分子图谱与 Google Cloud 的 Gemini Enterprise Agent Platform 结合：一方面预测并优化组织培养条件，另一方面训练模型把肿瘤分子图谱与实验药物反应和临床结果联系起来。公告称，其目标是据分子图谱预测药物疗效，并进一步帮助筛选更适合临床试验的患者群体。^[raw/articles/google-gelomics-ai-drug-discovery-2026-09-04.md]
 
-## 证据边界
+## Roche 案例信号
+
+Reuters 报道，Roche 表示已开始建设 autonomous AI-driven labs，以加速药物研发发现；公司称 2026 年前两个季度末回溯的研发管线决策中，40% 有可追踪的 AI 或计算贡献，Target Nexus 计划在 2026 年底参与 80% 的研究组合决策。这里的比例和研发成功率是公司在投资者日披露的指标，不能直接等同于 AI 的因果增益。^[raw/articles/reuters-roche-autonomous-ai-labs-2026-09-28.md]
+
+该案例把本页已有的“模型预测嵌入实验验证链条”扩展为更完整的闭环：实验执行、数据分析、组合决策与资源配置可能逐步连接，但自主程度、人工审批和可复现性仍需技术材料核验。
+
 
 当前材料只有合作方官方案例，且平台原型目标时间为 2027 年年中；个体患者治疗用途仍需临床验证。因此本页使用 `confidence: low`。尚不能据此证明模型在真实临床环境中提高疗效、降低成本或减少动物实验。
 
